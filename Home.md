@@ -99,7 +99,7 @@ Como se dijo antes, la autenticación de este microservicio se ha delegado en el
 
 1. **Interacción completa entre todos los microservicios de la aplicación integrando información.**
 
-Este microservicio hace uso del microservicio de usuarios para la autenticación, el microservicio de deliveries para enviar entregas de productos que hayan sido comprados y con el microservicio de productos para computar el precio final de los artículos comprados. De forma que este microservicio tiene una interacción completa entre todos ellos.
+Este microservicio hace uso del microservicio de usuarios para la autenticación, el microservicio de ventas para recibir las entregas de productos que hayan sido comprados por los clientes y con el microservicio de productos para obtener los proveedores de cada uno de los productos para poder generar una entrega por cada uno de los proveedores. De forma que este microservicio tiene una interacción completa entre todos ellos.
 
 <ins>Requisitos de la aplicación basada en microservicios avanzada (para los 10 puntos son necesarias 6 características)</ins>
 
@@ -107,7 +107,7 @@ Para este caso se especificarán las tareas realizadas por esta pareja para logr
 
 1. **Implementación del patrón "circuit breaker" en las comunicaciones con otros servicios.**
 
-Hemos usado HystrixJS para implementar el patrón Circuit Breaker, usado en las comunicaciones con otros microservicios y con la API de Stripe. Además, hemos implementado el Dashboard de Hystrix para monitorizar los flujos de paquetes entre nuestro microservicio y el resto de servicios: http://coffaine-sales.herokuapp.com/hystrix/
+Hemos usado HystrixJS para implementar el patrón Circuit Breaker, usado en las comunicaciones con otros microservicios y con la API de Stripe. Además, hemos implementado el Dashboard de Hystrix para monitorizar los flujos de paquetes entre nuestro microservicio y el resto de servicios: http://coffaine-deliveries.herokuapp.com/hystrix/
 
 2. **Tener un front end común que integre los frontends de cada uno de los microservicios.**
 
