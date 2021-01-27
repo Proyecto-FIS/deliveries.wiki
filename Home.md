@@ -67,10 +67,6 @@ Bajo la carpeta __tests__ de cada subcarpeta contenida en el código del fronten
 
 Las llamadas a la API, Redux y el LocalStorage son mockeadas. Además, no solo comprobamos el renderizado correcto de los componentes sino también su respuesta a eventos del usuario.
 
-3. **Consumo de algún API externa (distinta de las de los grupos de práctica).**
-
-Como este microservicio trata de realizar pagos en la aplicación, hemos consumido el API de Stripe mediante el uso de su SDK para realizar los pagos online, facilitando el cumplimiento de la legislación vigente en este aspecto. El consumo del API se puede observar en las rutas "payment" y "subscription" (https://github.com/Proyecto-FIS/sales/blob/payment/source/routes/)
-
 4. **Uso de redux como forma de gestionar el estado de los componentes de React en el frontend.**
 
 Como se puede observar en https://github.com/Proyecto-FIS/frontend/tree/main/src/redux, tenemos una store de redux definida, así como un conjunto de reducers y acciones para facilitar la gestión dinámica de los datos de la aplicación.
