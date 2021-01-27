@@ -133,8 +133,8 @@ Hemos usado la aplicación web de Clockify para tomar nota de las horas de esfue
 
 ### Daniel Martín Rodrigo
 
-Se puede observar el reporte aquí: 
+Se puede observar el reporte aquí: https://clockify.me/shared/6011e27bd0277a42967cb7c7
 
-Y un detalle de las actividades realizadas aquí: 
+Y un detalle de las actividades realizadas aquí: https://clockify.me/shared/6011e27bd0277a42967cb7c7
 
 
