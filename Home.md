@@ -22,9 +22,8 @@ Este microservicio puede accederse mediante la siguiente URL: http://coffaine-de
 
 4. **La API que gestione el recurso también debe ser accesible en una dirección bien versionada.**
 
-Para acceder a la API debe añadirse lo siguiente a la URL anterior: /api/v1/[nombre del recurso].
-
-Por ejemplo: http://coffaine-deliveries.herokuapp.com/api/v1/history devuelve el historial de compras de un usuario dado.
+Para acceder a la API debe añadirse lo siguiente a la URL anterior: /api/v1/[nombre del recurso]. 
+Todas la peticiones a este microservicio necesita autenticación.
 
 5. **Se debe tener una documentación de todas las operaciones de la API incluyendo las posibles peticiones y las respuestas recibidas.**
 
@@ -32,7 +31,7 @@ Se ha documentado el API del microservicio usando Swagger. Puede consultarse aqu
 
 6. **Debe tener persistencia utilizando MongoDB**
 
-El microservicio usa MongoDB para la persistencia de datos. Usamos el ORM Mongoose para acceder a la misma. Los detalles de conexión a la misma están en variables de entorno. Para producción, estamos usando MongoDB Atlas para montar un pequeño cluster para la persistencia de los datos y aumentar la disponibilidad de los mismos. Incluso en la integración continua, instalamos antes de ejecutar los test MongoDB para hacer pruebas de integración. Esto último se puede observar en https://github.com/Proyecto-FIS/deliveries/blob/main/.github/workflows/test.yml
+El microservicio usa MongoDB para la persistencia de datos. Usamos el ORM Mongoose para acceder a la misma. Los detalles de conexión a la misma están en variables de entorno. Para producción, estamos usando MongoDB Atlas para montar un pequeño cluster para la persistencia de los datos y aumentar la disponibilidad de los mismos.
 
 7. **Utilizar gestión del código fuente y mecanismos de integración continua: El código debe estar subido a un repositorio de Github siguiendo Github flow; el código debe compilarse y probarse automáticamente usando Travis.ci en cada commit**
 
